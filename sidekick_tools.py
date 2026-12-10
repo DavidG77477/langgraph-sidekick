@@ -16,7 +16,7 @@ from langchain_mcp_adapters.tools import load_mcp_tools
 load_dotenv(override=True)
 
 # Wikimedia rejects the wikipedia library's default user agent, so identify ourselves properly
-wikipedia.set_user_agent("agentic-track-course (https://edwarddonner.com)")
+wikipedia.set_user_agent("portfolio-sidekick/1.0")
 
 search = GoogleSerperRun(api_wrapper=GoogleSerperAPIWrapper())
 
